@@ -4,11 +4,16 @@ Welcome to the fleXRP Wiki! This wiki serves as the central knowledge base for t
 
 ## Quick Navigation
 
-- [Getting Started](#getting-started)
-- [Architecture Overview](#architecture-overview)
-- [Development Guide](#development-guide)
-- [API Documentation](#api-documentation)
-- [Deployment Guide](#deployment-guide)
+### Core Documentation
+- [Development Strategy](fleXRP-Development-Strategy)
+- [API Reference](API-Reference)
+- [Architecture](Architecture)
+- [Integration Guide](Integration-Guide)
+
+### Contributing
+- [Getting Started](Getting-Started)
+- [Code Standards](Code-Standards)
+- [Testing Guide](Testing-Guide)
 
 ## Getting Started
 
@@ -76,13 +81,17 @@ fleXRP follows a modular architecture designed for scalability and maintainabili
 
 ```
 fleXRP/
-├── docs/                   # Documentation
-├── src/                    # Source code
-│   ├── api/                # API implementation
-│   ├── core/               # Core business logic
-│   └── services/           # Service layer
-├── tests/                  # Test suite
-└── docker/                 # Docker configuration
+├── docker                 # Docker configuration files and compose setup
+├── docs                   # Documentation and API specifications
+├── node_modules           # NodeJS dependencies and modules
+├── src                    # Python source code
+│   ├── api                # API implementation and routes
+│   ├── core               # Core business logic and utilities
+│   └── services           # Service layer for business operations
+└── tests                  # Test suite
+    ├── api                # API endpoint and integration tests
+    ├── core               # Core functionality unit tests
+    └── services           # Service layer business logic tests
 ```
 
 ### Testing
@@ -99,31 +108,13 @@ We follow PEP 8 guidelines and use:
 - Flake8 for linting
 - MyPy for type checking
 
-## API Documentation
+## API Reference
 
-### Available Endpoints
+See our [API Reference](API-Reference) guide for detailed API documentation.
 
-- `/api/v1/payments/` - Payment operations
-- `/api/v1/wallet/` - Wallet management
-- `/api/v1/rates/` - Exchange rates
-- `/api/v1/webhooks/` - Webhook management
+## Integration Guide
 
-[Detailed API Documentation →](API-Documentation)
-
-## Deployment Guide
-
-### Production Deployment
-
-1. Configure environment variables
-2. Set up SSL certificates
-3. Initialize database
-4. Deploy using Docker Compose
-
-[Detailed Deployment Guide →](Deployment-Guide)
-
-## Contributing
-
-Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting changes.
+See our [Integration Guide](Integration-Guide) for details on deployment and integration.
 
 ## Support
 
@@ -132,8 +123,8 @@ Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting cha
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/fleXRPL/fleXRP/blob/main/LICENSE) file for details.
 
 ---
 
-*This wiki is maintained by the fleXRP team. Last updated: Thu Nov 28th, 2024.*
+*This documentation is maintained by the fleXRP team.*
